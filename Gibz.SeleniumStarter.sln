@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gibz.SeleniumStarter.Core", "Gibz.SeleniumStarter.Core\Gibz.SeleniumStarter.Core.csproj", "{11AD0999-A18C-4B20-B8A8-54B11809BFE0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gibz.SeleniumStarter.Console", "Gibz.SeleniumStarter.Console\Gibz.SeleniumStarter.Console.csproj", "{4C711770-3E47-42C8-939F-849B285FFFC7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gibz.SeleniumStarter.Tests", "Gibz.SeleniumStarter.Tests\Gibz.SeleniumStarter.Tests.csproj", "{2FCDACAD-09D2-4418-918C-FDBF02EACF93}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{11AD0999-A18C-4B20-B8A8-54B11809BFE0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11AD0999-A18C-4B20-B8A8-54B11809BFE0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11AD0999-A18C-4B20-B8A8-54B11809BFE0}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{11AD0999-A18C-4B20-B8A8-54B11809BFE0}.Debug|x64.Build.0 = Debug|Any CPU
+		{11AD0999-A18C-4B20-B8A8-54B11809BFE0}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{11AD0999-A18C-4B20-B8A8-54B11809BFE0}.Debug|x86.Build.0 = Debug|Any CPU
+		{11AD0999-A18C-4B20-B8A8-54B11809BFE0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11AD0999-A18C-4B20-B8A8-54B11809BFE0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{11AD0999-A18C-4B20-B8A8-54B11809BFE0}.Release|x64.ActiveCfg = Release|Any CPU
+		{11AD0999-A18C-4B20-B8A8-54B11809BFE0}.Release|x64.Build.0 = Release|Any CPU
+		{11AD0999-A18C-4B20-B8A8-54B11809BFE0}.Release|x86.ActiveCfg = Release|Any CPU
+		{11AD0999-A18C-4B20-B8A8-54B11809BFE0}.Release|x86.Build.0 = Release|Any CPU
+		{4C711770-3E47-42C8-939F-849B285FFFC7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C711770-3E47-42C8-939F-849B285FFFC7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C711770-3E47-42C8-939F-849B285FFFC7}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{4C711770-3E47-42C8-939F-849B285FFFC7}.Debug|x64.Build.0 = Debug|Any CPU
+		{4C711770-3E47-42C8-939F-849B285FFFC7}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{4C711770-3E47-42C8-939F-849B285FFFC7}.Debug|x86.Build.0 = Debug|Any CPU
+		{4C711770-3E47-42C8-939F-849B285FFFC7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C711770-3E47-42C8-939F-849B285FFFC7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4C711770-3E47-42C8-939F-849B285FFFC7}.Release|x64.ActiveCfg = Release|Any CPU
+		{4C711770-3E47-42C8-939F-849B285FFFC7}.Release|x64.Build.0 = Release|Any CPU
+		{4C711770-3E47-42C8-939F-849B285FFFC7}.Release|x86.ActiveCfg = Release|Any CPU
+		{4C711770-3E47-42C8-939F-849B285FFFC7}.Release|x86.Build.0 = Release|Any CPU
+		{2FCDACAD-09D2-4418-918C-FDBF02EACF93}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2FCDACAD-09D2-4418-918C-FDBF02EACF93}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2FCDACAD-09D2-4418-918C-FDBF02EACF93}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{2FCDACAD-09D2-4418-918C-FDBF02EACF93}.Debug|x64.Build.0 = Debug|Any CPU
+		{2FCDACAD-09D2-4418-918C-FDBF02EACF93}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{2FCDACAD-09D2-4418-918C-FDBF02EACF93}.Debug|x86.Build.0 = Debug|Any CPU
+		{2FCDACAD-09D2-4418-918C-FDBF02EACF93}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2FCDACAD-09D2-4418-918C-FDBF02EACF93}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2FCDACAD-09D2-4418-918C-FDBF02EACF93}.Release|x64.ActiveCfg = Release|Any CPU
+		{2FCDACAD-09D2-4418-918C-FDBF02EACF93}.Release|x64.Build.0 = Release|Any CPU
+		{2FCDACAD-09D2-4418-918C-FDBF02EACF93}.Release|x86.ActiveCfg = Release|Any CPU
+		{2FCDACAD-09D2-4418-918C-FDBF02EACF93}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
