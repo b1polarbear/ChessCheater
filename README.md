@@ -1,5 +1,7 @@
 # Gibz.SeleniumStarter
 
+aaaa
+
 Starter-Projekt für M450, Woche 12: Browser-Automatisierung mit Selenium und dem Page Object Model.
 
 Das Projekt ist vollständig umgesetzt und lauffähig. Sie müssen nichts implementieren. Nutzen Sie es als Vorlage für Ihre Projektarbeit.
